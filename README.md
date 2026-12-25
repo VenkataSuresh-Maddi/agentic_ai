@@ -1,5 +1,3 @@
-Here is a clean, minimal upgrade that keeps your exact content—no extra sections or fluff, just proper Markdown formatting and valid TOML:
-
 ```markdown
 ### How to add an MCP server to any host (Codex, Claude, etc.)
 
