@@ -4,7 +4,9 @@ This script (`agent.py`) answers weather questions, looks up popular places in a
 
 ## Install libraries
 
+```bash
 pip install langchain langchain-google-genai langgraph requests python-dotenv
+```
 
 ## API keys
 
@@ -22,6 +24,8 @@ google_maps_api=your_google_places_key
 
 ## Run
 
+```bash
 python3 tour_planning_weather_based/agent.py
+```
 
-Type `exit` to stop the execution loop
+Type `exit` to stop.
